@@ -1,27 +1,44 @@
-# 🚀 MyProject
+# 📚 보험사 시스템 분석
+* [📖 소개 및 작성 기준](Introduction)
 
-### 📚 문서
-* [📖 소개](Introduction)
-* [⚡ 설치방법](Setup)
-* [🔑 환경설정](Configuration)
+## 📝 도메인 별 요구사항 분석
+### 상품/계약 관리
+* [상품 개발](Product-Development)
+* [U/W](Underwriting)
+* [계약 관리](Contract-Management)
 
-### 💻 개발자 가이드
-* [🌟 기능 명세](Features)
-  * [사용자 인증](Authentication)
-  * [권한 관리](Authorization)
-  * [결제 시스템](Payment-System)
-* [🔧 아키텍처](Architecture)
-  * [백엔드 구조](Backend-Structure)
-  * [프론트엔드 구조](Frontend-Structure)
-* [📝 API 문서](API)
-  * [RESTful API](REST-API)
-  * [WebSocket](WebSocket)
+### 영업/마케팅
+* [마케팅 기획](Marketing-Planning)
+* [영업 조직 관리](Sales-Organization)
+* [영업 교육](Sales-Education)
+* [영업 활동](Sales-Activities)
+* [고객 정보 관리](Customer-Information)
 
-### 🛠 유지보수
-* [🐛 버그 리포트](Bug-Reports)
-* [📈 성능 모니터링](Performance)
-* [🔄 업데이트 로그](Update-Log)
+# 💻 보험사 시스템 설계
+* [소개 및 작성 기준](Design-Introduction)
 
----
-[📞 지원팀 연락처](Contact)
-[📜 라이선스](License)
+## Part A - 핵심 도메인
+* [Customer](Customer)
+* [Contract](Contract)
+* [Insurance](Insurance)
+* [Reward](Reward)
+* [Team](Team)
+
+## Part B - 업무 도메인
+### 상품/계약 관련 팀
+* [InsuranceDevelopment Team](Insurance-Development)
+* [ContractManagement Team](Contract-Management-Team)
+* [ContractManagementPolicy](Contract-Management-Policy)
+* [Underwriting Team](Underwriting-Team)
+* [AssumePolicy](Assume-Policy)
+
+### 영업/마케팅 관련 팀
+* [SellGroup Team](Sell-Group)
+* [Business Team](Business-Team)
+* [OperationPolicy](Operation-Policy)
+* [BusinessEducation Team](Business-Education)
+* [Education](Education)
+* [Education Student](Education-Student)
+* [Reward Team](Reward-Team)
+* [MarketingPlaning Team](Marketing-Planning-Team)
+* [CampaignProgram](Campaign-Program)
