@@ -46,6 +46,6 @@
 5. **상호작용 기술**
    - 내부 Actor(보험사)와 외부 Actor(고객 등)와의 상호작용을 기술
 
-## 유스케이스 전체 사진
+## Usecase 전체 사진
 ![image](https://github.com/user-attachments/assets/67697d44-62fb-4be3-9604-24ad43e5f4ce)
 ![image](https://github.com/user-attachments/assets/84193b96-584a-4334-88cc-e077ace07684)
