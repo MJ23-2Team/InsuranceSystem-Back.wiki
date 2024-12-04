@@ -47,7 +47,7 @@
    - 내부 Actor(보험사)와 외부 Actor(고객 등)와의 상호작용을 기술
 
 ## 보고서 전문
-[보험사전사시스템_요구사항분석_보고서.pdf](https://github.com/user-attachments/files/18002426/default.pdf)
+[보험사전사시스템_요구사항_분석_보고서.pdf](https://github.com/user-attachments/files/18002429/_._._.pdf)
 
 ## Usecase 전체 사진
 ![image](https://github.com/user-attachments/assets/67697d44-62fb-4be3-9604-24ad43e5f4ce)
